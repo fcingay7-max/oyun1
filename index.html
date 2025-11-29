@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Dijisu'ya Yardım Et</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="start-screen" id="startScreen">
+        <h1>🦖 Dijisu'ya Harflerden Kaçmasında Yardımcı Ol!</h1>
+        <p>Ekrana dokunarak başla ve zıpla!</p>
+        <p class="start-hint">Harflerden kaçın ve Dijisu'yu koru!</p>
+    </div>
+
+    <div class="game-container">
+        <div class="instructions">Ekrana dokunarak zıpla</div>
+        <div class="score">Skor: <span id="score">0</span></div>
+        <div class="high-score">En Yüksek: <span id="highScore">0</span></div>
+        <div class="speed-indicator">Hız: <span id="speed">1.0x</span></div>
+        <div class="ground"></div>
+        <div class="dino-shadow" id="dinoShadow"></div>
+        <div class="dino" id="dino">
+            <div class="dino-body"></div>
+            <div class="dino-legs">
+                <div class="leg"></div>
+                <div class="leg"></div>
+            </div>
+        </div>
+        <button class="jump-button" id="jumpButton">ZIPLA</button>
+    </div>
+
+    <div class="error-popup" id="errorPopup">
+        <div class="error-content">
+            <div class="sad-face">😢</div>
+            <h3>Dijisu'ya Yardımcı Olamadın!</h3>
+            <p class="error-message">Üzgünüz, harflerden kaçamadın ve oyun bitti.</p>
+            <img src="images/error_404.png" alt="Error 404">
+            <p class="error-encouragement">Tekrar dene, daha iyisini yapabilirsin! 💪</p>
+            <button class="try-again-btn" onclick="restartGame()">Tekrar Dene</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
